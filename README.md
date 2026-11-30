@@ -12,3 +12,13 @@ pour voir l'avenir
 -
 
 - un texte /un question pour la boule de crystal
+
+| un truc | oui/non |
+| ------ | ------ |
+
+| i18n (je suis majeure je veux etre cool/independante, voyager ou je vuex traduire, ou payer avec des carte bancaire | style de ce repository : oui |
+| differenes, gps vs router | non |
+| j'utilise une library / gem | oui |
+| je hake  ma region | oui |
+| hack a friend | oui |
+| j'utilise une library/gem pour perturber/personnaliser le quotidien ou la tâche dans l'app | ne sait pas |
