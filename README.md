@@ -21,3 +21,4 @@ pour voir l'avenir
 | je hake  ma region | oui |
 | hack a friend | oui |
 | j'utilise une library/gem pour perturber/personnaliser le quotidien ou la tâche dans l'app | ne sait pas |
+| je suis adulte /grande/independante , on peut pas me dire dire ce que je dois faire, et des libraries python/ruby peuvent perturber ton quotidien | peut etre |
