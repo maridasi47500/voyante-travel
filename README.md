@@ -15,7 +15,6 @@ pour voir l'avenir
 
 | un truc | oui/non |
 | ------ | ------ |
-
 | i18n (je suis majeure je veux etre cool/independante, voyager ou je vuex traduire, ou payer avec des carte bancaire | style de ce repository : oui |
 | differenes, gps vs router | non |
 | j'utilise une library / gem | oui |
